@@ -13,5 +13,5 @@ manifest:
   - name: Anjay-zephyr-module
     submodules: true
     remote: anjay
-    revision: 2d4343e2401a4667fbc2c77daaac9e63d6530801
+    revision: f241c19811ca98f76920dac3a315f744e721b919
     path: modules/lib/anjay-zephyr-module
